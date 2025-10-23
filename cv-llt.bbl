@@ -1,0 +1,427 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{ydnt/global//global/global}
+    \entry{RafiQuartet2025}{misc}{}
+      \name{author}{4}{}{%
+        {{un=0,uniquepart=base,hash=2f54c03b6fd793e24e1d83db39d0bfd1}{%
+           family={Rafi},
+           familyi={R\bibinitperiod},
+           given={Abdur},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f14d2285520e96df55602cead6f5b4c7}{%
+           family={Rumi},
+           familyi={R\bibinitperiod},
+           given={Ahmed\bibnamedelimb Mahir\bibnamedelima Sultan},
+           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c0b0746c2f1fb2685ccd28607e1b45d3}{%
+           family={\textbf{Sheikh\bibnamedelimb Azizul\bibnamedelimb Hakim}},
+           familyi={S\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=7b066a7d3eea1fc7dc38c3d96870182c}{%
+           family={Bayzid},
+           familyi={B\bibinitperiod},
+           given={Md\bibnamedelima Shamsuzzoha},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {bioRxiv}%
+      }
+      \strng{namehash}{764a601d7e4ed23d42a591f5c5e18df2}
+      \strng{fullhash}{764a601d7e4ed23d42a591f5c5e18df2}
+      \strng{bibnamehash}{764a601d7e4ed23d42a591f5c5e18df2}
+      \strng{authorbibnamehash}{764a601d7e4ed23d42a591f5c5e18df2}
+      \strng{authornamehash}{764a601d7e4ed23d42a591f5c5e18df2}
+      \strng{authorfullhash}{764a601d7e4ed23d42a591f5c5e18df2}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Preprint}
+      \field{title}{Quartet-based Genome-scale Species Tree Inference using Multicopy Gene Family Trees}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{doi}
+      \verb 10.1101/2025.04.04.647228
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1101/2025.04.04.647228
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1101/2025.04.04.647228
+      \endverb
+    \endentry
+    \entry{RafiWQFM2025}{article}{}
+      \name{author}{9}{}{%
+        {{un=0,uniquepart=base,hash=2f54c03b6fd793e24e1d83db39d0bfd1}{%
+           family={Rafi},
+           familyi={R\bibinitperiod},
+           given={Abdur},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f14d2285520e96df55602cead6f5b4c7}{%
+           family={Rumi},
+           familyi={R\bibinitperiod},
+           given={Ahmed\bibnamedelimb Mahir\bibnamedelima Sultan},
+           giveni={A\bibinitperiod\bibinitdelim M\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c0b0746c2f1fb2685ccd28607e1b45d3}{%
+           family={\textbf{Sheikh\bibnamedelimb Azizul\bibnamedelimb Hakim}},
+           familyi={S\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=c474aba486e6a55668ed4c5dc78b7ba5}{%
+           family={Sohaib},
+           familyi={S\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=12705f798134dfe5c7740ee053f379fa}{%
+           family={Tahmid},
+           familyi={T\bibinitperiod},
+           given={Md\bibnamedelima Toki},
+           giveni={M\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=5fa8f798fb06a91c5e58aadcff06faec}{%
+           family={Momin},
+           familyi={M\bibinitperiod},
+           given={Rabib\bibnamedelimb Jahin\bibnamedelima Ibn},
+           giveni={R\bibinitperiod\bibinitdelim J\bibinitperiod\bibinitdelim I\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=6324adeb6a2c88b64e4c4a677c11d4d3}{%
+           family={Zaman},
+           familyi={Z\bibinitperiod},
+           given={Tanjeem\bibnamedelima Azwad},
+           giveni={T\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=162e452925632993de482d62758a2ff2}{%
+           family={Reaz},
+           familyi={R\bibinitperiod},
+           given={Rezwana},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7b066a7d3eea1fc7dc38c3d96870182c}{%
+           family={Bayzid},
+           familyi={B\bibinitperiod},
+           given={Md\bibnamedelima Shamsuzzoha},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{a5b02d608e9360067f95c74faa6312fd}
+      \strng{fullhash}{a5b02d608e9360067f95c74faa6312fd}
+      \strng{bibnamehash}{a5b02d608e9360067f95c74faa6312fd}
+      \strng{authorbibnamehash}{a5b02d608e9360067f95c74faa6312fd}
+      \strng{authornamehash}{a5b02d608e9360067f95c74faa6312fd}
+      \strng{authorfullhash}{a5b02d608e9360067f95c74faa6312fd}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Bioinformatics Advances}
+      \field{number}{1}
+      \field{title}{{wQFM-TREE: highly accurate and scalable quartet-based species tree inference from gene trees}}
+      \field{volume}{5}
+      \field{year}{2025}
+      \true{nocite}
+      \field{pages}{vbaf053}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1093/bioadv/vbaf053
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1093/bioadv/vbaf053
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1093/bioadv/vbaf053
+      \endverb
+    \endentry
+    \entry{ShantoDFCon2025}{misc}{}
+      \name{author}{11}{}{%
+        {{un=0,uniquepart=base,hash=27a2b4bedf348b83a4ad3f1ba9fda5db}{%
+           family={Shanto},
+           familyi={S\bibinitperiod},
+           given={MD\bibnamedelima Sadik\bibnamedelima Hossain},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f6215d5a3ec5c8da0e2b4691022b9bff}{%
+           family={Dihan},
+           familyi={D\bibinitperiod},
+           given={Mahir\bibnamedelima Labib},
+           giveni={M\bibinitperiod\bibinitdelim L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a02814212d567f16fd24a8a31eee45c3}{%
+           family={Ghosh},
+           familyi={G\bibinitperiod},
+           given={Souvik},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=cfe4f4b8c52344d829c09ecb008c8015}{%
+           family={Anonto},
+           familyi={A\bibinitperiod},
+           given={Riad\bibnamedelima Ahmed},
+           giveni={R\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=75de7c9928bdabb869dc3ccdd94506d5}{%
+           family={Chowdhury},
+           familyi={C\bibinitperiod},
+           given={Hafijul\bibnamedelima Hoque},
+           giveni={H\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7a23dd0599c1ba9af4ba866b138e4f57}{%
+           family={Muhtasim},
+           familyi={M\bibinitperiod},
+           given={Abir},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=22a7a10db2dcc3d69e21521f3dceb6ea}{%
+           family={Ahsan},
+           familyi={A\bibinitperiod},
+           given={Rakib},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bddd3c99067bfc72a85db335daddc34d}{%
+           family={Hassan},
+           familyi={H\bibinitperiod},
+           given={MD\bibnamedelima Tanvir},
+           giveni={M\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=3c512442acc3eff675d360ab3eee160e}{%
+           family={Sojib},
+           familyi={S\bibinitperiod},
+           given={MD\bibnamedelima Roqunuzzaman},
+           giveni={M\bibinitperiod\bibinitdelim R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c0b0746c2f1fb2685ccd28607e1b45d3}{%
+           family={\textbf{Sheikh\bibnamedelimb Azizul\bibnamedelimb Hakim}},
+           familyi={S\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{un=1,uniquepart=given,hash=a2705ebf752ceaf4022158d480c3a920}{%
+           family={Rahman},
+           familyi={R\bibinitperiod},
+           given={M.\bibnamedelimi Saifur},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=1}}%
+      }
+      \list{publisher}{1}{%
+        {arXiv}%
+      }
+      \strng{namehash}{1b8bb5d22a814246be60cea72f5ce585}
+      \strng{fullhash}{1b8bb5d22a814246be60cea72f5ce585}
+      \strng{bibnamehash}{1b8bb5d22a814246be60cea72f5ce585}
+      \strng{authorbibnamehash}{1b8bb5d22a814246be60cea72f5ce585}
+      \strng{authornamehash}{1b8bb5d22a814246be60cea72f5ce585}
+      \strng{authorfullhash}{1b8bb5d22a814246be60cea72f5ce585}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{cs.CV}
+      \field{eprinttype}{arXiv}
+      \field{note}{Preprint}
+      \field{title}{{DFCon: Attention-Driven Supervised Contrastive Learning for Robust Deepfake Detection}}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{eprint}
+      \verb 2501.16704
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2501.16704
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2501.16704
+      \endverb
+    \endentry
+    \entry{HakimLook2025}{inproceedings}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=c0b0746c2f1fb2685ccd28607e1b45d3}{%
+           family={\textbf{Sheikh\bibnamedelimb Azizul\bibnamedelimb Hakim}},
+           familyi={S\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=96ee19aa294e58dafd1f60c966f6d1da}{%
+           family={Roy},
+           familyi={R\bibinitperiod},
+           given={Kowshic},
+           giveni={K\bibinitperiod},
+           givenun=0}}%
+        {{un=1,uniquepart=given,hash=a2705ebf752ceaf4022158d480c3a920}{%
+           family={Rahman},
+           familyi={R\bibinitperiod},
+           given={M\bibnamedelima Saifur},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=1}}%
+      }
+      \strng{namehash}{b548cb4440e65e68ef90929d9f1e27dd}
+      \strng{fullhash}{b548cb4440e65e68ef90929d9f1e27dd}
+      \strng{bibnamehash}{b548cb4440e65e68ef90929d9f1e27dd}
+      \strng{authorbibnamehash}{b548cb4440e65e68ef90929d9f1e27dd}
+      \strng{authornamehash}{b548cb4440e65e68ef90929d9f1e27dd}
+      \strng{authorfullhash}{b548cb4440e65e68ef90929d9f1e27dd}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{ICML 2025 Workshop on Multi-modal Foundation Models and Large Language Models for Life Sciences (FM4LS)}
+      \field{note}{Workshop paper}
+      \field{title}{A Look at the Isotropy of Pretrained Protein Language Models}
+      \field{year}{2025}
+      \true{nocite}
+      \verb{urlraw}
+      \verb https://arxiv.org/html/2510.10655v1
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/html/2510.10655v1
+      \endverb
+    \endentry
+    \entry{HakimApproximation2024}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=c0b0746c2f1fb2685ccd28607e1b45d3}{%
+           family={\textbf{Sheikh\bibnamedelimb Azizul\bibnamedelimb Hakim}},
+           familyi={S\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=924f3ef1edc0e212bef56ed28efc8af4}{%
+           family={Nishat},
+           familyi={N\bibinitperiod},
+           given={RI},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=1,uniquepart=given,hash=a4781ccc16115de87807407c20a1e0cd}{%
+           family={Rahman},
+           familyi={R\bibinitperiod},
+           given={MS},
+           giveni={M\bibinitperiod},
+           givenun=1}}%
+      }
+      \strng{namehash}{15a5f628f77061ab5f4c22a942d08106}
+      \strng{fullhash}{15a5f628f77061ab5f4c22a942d08106}
+      \strng{bibnamehash}{15a5f628f77061ab5f4c22a942d08106}
+      \strng{authorbibnamehash}{15a5f628f77061ab5f4c22a942d08106}
+      \strng{authornamehash}{15a5f628f77061ab5f4c22a942d08106}
+      \strng{authorfullhash}{15a5f628f77061ab5f4c22a942d08106}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{The Computer Journal}
+      \field{number}{10}
+      \field{title}{Approximation algorithms for maximum weighted internal spanning trees in regular graphs and subdivisions of graphs}
+      \field{volume}{67}
+      \field{year}{2024}
+      \true{nocite}
+      \field{pages}{2898\bibrangedash 2905}
+      \range{pages}{8}
+      \verb{doi}
+      \verb 10.1093/comjnl/bxae055
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1093/comjnl/bxae055
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1093/comjnl/bxae055
+      \endverb
+    \endentry
+    \entry{HakimWQFM2024}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=c0b0746c2f1fb2685ccd28607e1b45d3}{%
+           family={\textbf{Sheikh\bibnamedelimb Azizul\bibnamedelimb Hakim}},
+           familyi={S\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=f8d5e5ad8da5f6dc194a9b27b3139e78}{%
+           family={Ratul},
+           familyi={R\bibinitperiod},
+           given={Md\bibnamedelima Rownok\bibnamedelima Zahan},
+           giveni={M\bibinitperiod\bibinitdelim R\bibinitperiod\bibinitdelim Z\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=7b066a7d3eea1fc7dc38c3d96870182c}{%
+           family={Bayzid},
+           familyi={B\bibinitperiod},
+           given={Md\bibnamedelima Shamsuzzoha},
+           giveni={M\bibinitperiod\bibinitdelim S\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{13d20b885bf8cc5bbaa641351181f9cd}
+      \strng{fullhash}{13d20b885bf8cc5bbaa641351181f9cd}
+      \strng{bibnamehash}{13d20b885bf8cc5bbaa641351181f9cd}
+      \strng{authorbibnamehash}{13d20b885bf8cc5bbaa641351181f9cd}
+      \strng{authornamehash}{13d20b885bf8cc5bbaa641351181f9cd}
+      \strng{authorfullhash}{13d20b885bf8cc5bbaa641351181f9cd}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Bioinformatics Advances}
+      \field{number}{1}
+      \field{title}{{wQFM-DISCO: DISCO-enabled wQFM improves phylogenomic analyses despite the presence of paralogs}}
+      \field{volume}{4}
+      \field{year}{2024}
+      \true{nocite}
+      \field{pages}{vbae189}
+      \range{pages}{-1}
+      \verb{doi}
+      \verb 10.1093/bioadv/vbae189
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1093/bioadv/vbae189
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1093/bioadv/vbae189
+      \endverb
+    \endentry
+    \entry{HakimNewResults2022}{article}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=c0b0746c2f1fb2685ccd28607e1b45d3}{%
+           family={\textbf{Sheikh\bibnamedelimb Azizul\bibnamedelimb Hakim}},
+           familyi={S\bibinitperiod\bibinitdelim A\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{un=0,uniquepart=base,hash=1432a78cb1fa0067972c23dccff4e2ed}{%
+           family={Papan},
+           familyi={P\bibinitperiod},
+           given={BB},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=1,uniquepart=given,hash=a4781ccc16115de87807407c20a1e0cd}{%
+           family={Rahman},
+           familyi={R\bibinitperiod},
+           given={MS},
+           giveni={M\bibinitperiod},
+           givenun=1}}%
+      }
+      \strng{namehash}{db2c56ed4059f7c62f811705485279e5}
+      \strng{fullhash}{db2c56ed4059f7c62f811705485279e5}
+      \strng{bibnamehash}{db2c56ed4059f7c62f811705485279e5}
+      \strng{authorbibnamehash}{db2c56ed4059f7c62f811705485279e5}
+      \strng{authornamehash}{db2c56ed4059f7c62f811705485279e5}
+      \strng{authorfullhash}{db2c56ed4059f7c62f811705485279e5}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Information Processing Letters}
+      \field{title}{{New results on Pairwise Compatibility Graphs}}
+      \field{volume}{178}
+      \field{year}{2022}
+      \true{nocite}
+      \field{pages}{106284}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.ipl.2022.106284
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1016/j.ipl.2022.106284
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1016/j.ipl.2022.106284
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
